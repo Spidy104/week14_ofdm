@@ -1,0 +1,22 @@
+# Build directories
+build/
+build_ninja/
+out/
+
+# Generated files
+ofdm_output.csv
+
+# Documentation
+html/
+latex/
+
+# IDE and Editor files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Cache
+.cache/
+.clangd/
