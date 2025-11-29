@@ -19,4 +19,4 @@ latex/
 
 # Cache
 .cache/
-.clangd/
+.clangd
