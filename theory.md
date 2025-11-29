@@ -8,14 +8,17 @@ OFDM is a multi-carrier modulation scheme that transmits data over a large numbe
 
 ### 1.1. Orthogonality Condition
 Two signals $x_1(t)$ and $x_2(t)$ are orthogonal over a symbol period $T$ if:
+
 $$ \int_{0}^{T} x_1(t) x_2^*(t) dt = 0 $$
 
 In OFDM, subcarriers are chosen such that they are orthogonal harmonics. The $k$-th subcarrier is a complex exponential:
+
 $$ \phi_k(t) = e^{j 2\pi k \Delta f t} $$
 where $\Delta f = 1/T$ is the subcarrier spacing.
 
 ### 1.2. The OFDM Symbol
 An OFDM symbol in the time domain, $x(t)$, is the sum of $N$ modulated subcarriers:
+
 $$ x(t) = \sum_{k=0}^{N-1} X_k e^{j 2\pi k \Delta f t} $$
 where:
 *   $N$ is the number of subcarriers (FFT size).
@@ -23,6 +26,7 @@ where:
 
 ### 1.3. Discrete Implementation (IDFT/IFFT)
 In digital systems, we process discrete samples. Sampling $x(t)$ at $t = n T_s$ (where $T_s = T/N$) yields the Inverse Discrete Fourier Transform (IDFT):
+
 $$ x[n] = \frac{1}{\sqrt{N}} \sum_{k=0}^{N-1} X[k] e^{j 2\pi k n / N} $$
 for $n = 0, 1, ..., N-1$.
 
